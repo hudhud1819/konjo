@@ -1,0 +1,583 @@
+.head-dashboard {
+  padding: 20px;
+}
+
+.head-dashboard h2 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.welcome-message {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-card h3 {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.stat-number {
+  font-size: 36px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 10px 0;
+}
+
+.stat-detail {
+  font-size: 12px;
+  color: #888;
+}
+
+.budget-bar {
+  width: 100%;
+  height: 6px;
+  background-color: #e9ecef;
+  border-radius: 3px;
+  margin: 8px 0;
+  overflow: hidden;
+}
+
+.budget-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #28a745, #ffc107);
+  border-radius: 3px;
+}
+
+.budget-status {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Performance Metrics */
+.performance-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.metric {
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.metric-label {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.metric-value {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 5px 0;
+}
+
+.metric-trend {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.metric-trend.positive {
+  color: #28a745;
+}
+
+.metric-trend.negative {
+  color: #dc3545;
+}
+
+.metric-trend.neutral {
+  color: #ffc107;
+}
+
+/* Managers Grid */
+.managers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.manager-card {
+  padding: 20px;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.manager-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.manager-avatar {
+  width: 40px;
+  height: 40px;
+  background-color: #8e44ad;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.manager-info h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.manager-role {
+  font-size: 12px;
+  color: #666;
+  margin-top: 2px;
+}
+
+.manager-stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 15px 0;
+  padding: 10px 0;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+}
+
+.manager-stat {
+  text-align: center;
+}
+
+.manager-stat .stat-label {
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 2px;
+}
+
+.manager-stat .stat-value {
+  font-size: 16px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.manager-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* Department Requests Table */
+.department-requests-table {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.department-requests-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.department-requests-table th {
+  background-color: #f8f9fa;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #495057;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.department-requests-table td {
+  padding: 12px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-badge.pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status-badge.approved {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status-badge.rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.status-badge.in-review {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
+
+/* Budget Summary */
+.budget-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.budget-item {
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.budget-label {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.budget-amount {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 10px 0;
+}
+
+.budget-amount.available {
+  color: #28a745;
+}
+
+.budget-progress {
+  margin-top: 15px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #3498db;
+}
+
+.budget-used {
+  font-size: 12px;
+  color: #666;
+}
+
+.budget-remaining {
+  font-size: 12px;
+  color: #28a745;
+  font-weight: 600;
+}
+
+/* Strategic Approvals */
+.strategic-approvals {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.strategic-approval-card {
+  padding: 25px;
+  border: 2px solid #dee2e6;
+  border-radius: 10px;
+  background-color: white;
+}
+
+.approval-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.approval-header h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.approval-amount {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.approval-details p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.approval-recommendations {
+  margin: 15px 0;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+}
+
+.recommendation {
+  display: flex;
+  gap: 10px;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.recommender {
+  font-weight: 600;
+  color: #495057;
+  min-width: 100px;
+}
+
+.recommendation-text.positive {
+  color: #28a745;
+}
+
+.recommendation-text.neutral {
+  color: #ffc107;
+}
+
+.approval-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.insa-btn.large {
+  padding: 12px 24px;
+  font-size: 14px;
+}
+
+/* Approval History */
+.approval-history {
+  margin-top: 20px;
+}
+
+.history-item {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.history-item:last-child {
+  border-bottom: none;
+}
+
+.history-title {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.history-details {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.history-status {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.history-status.approved {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.history-status.rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.history-status.in-review {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
+
+.history-date {
+  font-size: 12px;
+  color: #666;
+}
+
+.history-amount {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Department Structure */
+.management-actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.department-structure {
+  margin-top: 30px;
+}
+
+.org-chart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.org-level {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.org-node {
+  padding: 15px 20px;
+  border: 2px solid #dee2e6;
+  border-radius: 8px;
+  background-color: white;
+  text-align: center;
+  min-width: 180px;
+}
+
+.head-node {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+}
+
+.head-node .node-title {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.head-node .node-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.head-node .node-role {
+  font-size: 14px;
+}
+
+.manager-node {
+  border-color: #3498db;
+}
+
+.manager-node .node-title {
+  font-size: 14px;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.manager-node .node-name {
+  font-size: 16px;
+  color: #2c3e50;
+  margin: 5px 0;
+}
+
+.manager-node .node-team {
+  font-size: 12px;
+  color: #666;
+}
+
+.manager-node .node-performance {
+  font-size: 11px;
+  color: #28a745;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.org-connector {
+  width: 2px;
+  height: 40px;
+  background-color: #dee2e6;
+  margin: 10px 0;
+}
+
+.org-row {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Goals List */
+.goals-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.goal-item {
+  padding: 20px;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.goal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.goal-header h4 {
+  margin: 0;
+  font-size: 16px;
+  color: #2c3e50;
+}
+
+.goal-progress {
+  font-size: 18px;
+  font-weight: bold;
+  color: #3498db;
+}
+
+.goal-progress-bar {
+  width: 100%;
+  height: 10px;
+  background-color: #e9ecef;
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.goal-details {
+  font-size: 12px;
+  color: #666;
+  margin-top: 8px;
+}
